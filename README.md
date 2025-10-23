@@ -1,0 +1,2 @@
+# powershell
+powershellのコマンドの共有
