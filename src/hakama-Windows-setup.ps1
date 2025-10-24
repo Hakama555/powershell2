@@ -25,7 +25,8 @@ winget install -e --id ElectronicArts.EADesktop                 # EA app（BF6 �
 winget install -e --id OBSProject.OBSStudio                     # OBS Studio（公式もwinget記載）【ID確認】:contentReference[oaicite:6]{index=6}
 winget install -e --id Guru3D.Afterburner                       # MSI Afterburner  【ID確認】:contentReference[oaicite:7]{index=7}
 winget install -e --id TechPowerUp.GPU-Z                        # GPU-Z            【ID確認】:contentReference[oaicite:8]{index=8}
-# winget install -e --id Andersama.obs-asio                     # （必要なら）OBS ASIO プラグイン  【ID確認】:contentReference[oaicite:9]{index=9}
+winget install -e --id Andersama.obs-asio                     # （必要なら）OBS ASIO プラグイン  【ID確認】:contentReference[oaicite:9]{index=9}
+winget install -e --id Wondershare.Filmora                     # WondershareFilmora 動画編集用
 
 # 7) ボイス＆コミュニケーション
 winget install -e --id Discord.Discord                          # Discord           【ID確認】:contentReference[oaicite:10]{index=10}
@@ -44,6 +45,12 @@ winget install -e --id ESET.Security                            # ESET セキュ
 # 11) 便利系（必要ならだけ）
 winget install -e --id 7zip.7zip                              # 7-Zip             【ID確認】:contentReference[oaicite:16]{index=16}
 winget install -e --id Git.Git                                # Git for Windows   【ID確認】:contentReference[oaicite:17]{index=17}
+winget install -e --id Anaconda.Anaconda3                     # Anaconda3 Pythonの学習用に
+
+# 12) Note系 
+winget install -e --id Obsidian.Obsidian                      
+winget install -e --id Notion.NotionCalendar
+winget install -e --id Notion.Notion
 
 # ── 最後に（任意）：一括アップデートの型 ──
 winget upgrade --all --include-unknown    # 公式の install/upgrade 基本  【参照】:contentReference[oaicite:18]{index=18}
